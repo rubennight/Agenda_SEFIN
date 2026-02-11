@@ -1,0 +1,7 @@
+service\UsuarioService.class
+service\DashboardService.class
+App.class
+db\DatabaseInit.class
+controller\DashboardController.class
+db\Database.class
+service\Usuario.class

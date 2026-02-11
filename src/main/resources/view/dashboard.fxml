@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="600" prefWidth="1000" styleClass="root" stylesheets="@dashboard.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController">
+
+    <!-- SIDEBAR -->
+    <left>
+        <VBox fx:id="sidebar" spacing="24" styleClass="sidebar">
+            <VBox alignment="CENTER" spacing="12">
+                <Label styleClass="sidebar-user" text="Rubén" />
+            </VBox>
+
+            <VBox spacing="12" styleClass="menu">
+                <Label styleClass="menu-item active" text="🏠  Inicio" />
+                <Label styleClass="menu-item" text="📊  Reportes" />
+                <Label styleClass="menu-item" text="⚙️  Configuración" />
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- HEADER -->
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="16" styleClass="header">
+            <Label onMouseClicked="#toggleMenu" styleClass="menu-toggle" text="☰" />
+            
+            <ImageView fitHeight="40" fitWidth="40" styleClass="avatar small" />
+            <Label styleClass="title" text="Dashboard" />
+        </HBox>
+    </top>
+
+    <!-- CONTENT -->
+    <center>
+        <VBox spacing="24" styleClass="content">
+
+            <!-- FILA SUPERIOR -->
+            <HBox spacing="24">
+                <VBox prefHeight="160" prefWidth="220" styleClass="card">
+                    <Label styleClass="card-title" text="Estadística 1" />
+                    <Label styleClass="card-value green" text="1,234" />
+                </VBox>
+
+                <VBox prefHeight="160" prefWidth="220" styleClass="card">
+                    <Label styleClass="card-title" text="Estadística 2" />
+                    <Label styleClass="card-value blue" text="5,678" />
+                </VBox>
+            </HBox>
+
+            <!-- FILA INFERIOR (FULL WIDTH) -->
+            <VBox prefHeight="160.0" prefWidth="716.0" styleClass="card">
+                <Label styleClass="card-title" text="Llamada Nueva" />
+            <DatePicker promptText="Fecha de Llamada" />
+            <Label styleClass="card-title" text="Usuario" />
+            <ChoiceBox fx:id="usuarioChoiceBox" prefHeight="28.0" prefWidth="180.0" />
+            </VBox>
+
+        </VBox>
+    </center>
+
+
+</BorderPane>

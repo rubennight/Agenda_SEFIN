@@ -1,0 +1,110 @@
+/* ===== ROOT BACKGROUND ===== */
+.root {
+    -fx-background-color: linear-gradient(
+        to bottom right,
+        #fdfbfb,
+        #ebedee,
+        #e8f0ff,
+        #f6f3ff
+    );
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    -fx-padding: 24;
+    -fx-pref-width: 220;
+    -fx-background-color: rgba(255, 255, 255, 0.6);
+    -fx-background-radius: 0 24 24 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 24, 0, 4, 0);
+}
+
+.sidebar-user {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c2c2c;
+}
+
+/* ===== MENU ===== */
+.menu-item {
+    -fx-padding: 12 16;
+    -fx-background-radius: 16;
+    -fx-font-size: 14px;
+    -fx-text-fill: #555;
+}
+
+.menu-item:hover {
+    -fx-background-color: rgba(255,255,255,0.8);
+    -fx-cursor: hand;
+}
+
+.menu-item.active {
+    -fx-background-color: rgba(255,255,255,0.95);
+    -fx-font-weight: bold;
+}
+
+.menu-toggle {
+    -fx-font-size: 20px;
+    -fx-padding: 8 14;
+    -fx-background-radius: 12;
+    -fx-text-fill: #444;
+}
+
+.menu-toggle:hover {
+    -fx-background-color: rgba(255,255,255,0.85);
+    -fx-cursor: hand;
+}
+
+
+/* ===== HEADER ===== */
+.header {
+    -fx-padding: 24;
+    -fx-background-color: rgba(255, 255, 255, 0.55);
+    -fx-background-radius: 0 0 24 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 24, 0, 0, 6);
+}
+
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c2c2c;
+}
+
+/* ===== AVATAR ===== */
+.avatar {
+    -fx-background-radius: 100;
+    -fx-border-radius: 100;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 12, 0, 0, 4);
+}
+
+.avatar.small {
+    -fx-fit-width: 40;
+    -fx-fit-height: 40;
+}
+
+/* ===== CONTENT ===== */
+.content {
+    -fx-padding: 32;
+}
+
+/* ===== CARDS ===== */
+.card {
+    -fx-max-width: Infinity;
+    -fx-padding: 20;
+    -fx-spacing: 10;
+    -fx-background-color: rgba(255, 255, 255, 0.65);
+    -fx-background-radius: 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 30, 0, 0, 10);
+}
+
+.card-title {
+    -fx-font-size: 14px;
+    -fx-text-fill: #6b6b6b;
+}
+
+.card-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.card-value.green { -fx-text-fill: #2ecc71; }
+.card-value.blue  { -fx-text-fill: #3498db; }
